@@ -9,7 +9,7 @@ Should be clean.
 `git push`
 4. Set version in gradle.properties according to [Semantic Versioning](http://semver.org/)
 5. Tag version
-`git tag v1.0.0`
+`git tag v1.0.0 -a`
 6. Upload to Maven Central
 `./gradlew upload`
 7. Check and release on Maven Central
