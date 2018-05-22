@@ -1,0 +1,1 @@
+We use the same coding style as [Opt4J](https://github.com/felixreimann/opt4j/wiki/Coding-style).
